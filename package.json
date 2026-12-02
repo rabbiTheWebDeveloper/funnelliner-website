@@ -16,7 +16,7 @@
     "@mui/icons-material": "^5.10.15",
     "@mui/material": "^5.10.15",
     "@reduxjs/toolkit": "^1.9.0",
-    "axios": "^1.2.1",
+    "axios": "^1.20.0",
     "bootstrap": "^5.2.2",
     "detect-browser": "^5.3.0",
     "get-ip-addresses": "^1.1.0",
